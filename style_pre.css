@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.premium {
+  text-align: center;
+}
+
+.premium h1 {
+  color: #1db954;
+  font-size: 36px;
+}
+
+.card {
+  background: #181818;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 10px;
+  width: 280px;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card ul li {
+  margin: 10px 0;
+}
+
+button {
+  margin-top: 15px;
+  background: #1db954;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
